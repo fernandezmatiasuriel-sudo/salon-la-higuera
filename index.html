@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Higuera · Salón de fiestas en Villa Pueyrredón</title>
+<meta name="description" content="Salón de fiestas en Villa Pueyrredón para cumples infantiles, teens, eventos sociales y empresariales. Ladines 3091, CABA.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<style>
+:root{--sand:#F4EDE6;--blush:#E8CFC6;--rose:#C9978A;--clay:#9C6B5E;--ink:#3A2F2B;--mute:#85756E;--white:#FFFCF9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--sand);color:var(--ink);font-family:Jost,sans-serif;font-weight:300;line-height:1.75;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,90%);margin:auto}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding:30px 0}
+.logo{display:flex;flex-direction:column;align-items:center;font-family:Cormorant,serif;font-size:22px;letter-spacing:.3em;font-weight:500}
+.logo svg{width:30px;height:30px;margin-bottom:2px}
+nav ul{display:flex;gap:40px;list-style:none;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+nav ul a{position:relative}nav ul a:after{content:"";position:absolute;left:0;bottom:-4px;height:1px;width:0;background:var(--ink);transition:.3s}nav ul a:hover:after{width:100%}
+/* HERO editorial asimétrico */
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:end;padding:40px 0 120px}
+.hero h1{font-family:Cormorant,serif;font-weight:400;font-size:clamp(52px,7.5vw,112px);line-height:.92;letter-spacing:-.01em}
+.hero h1 i{color:var(--clay)}
+.hero .side{display:flex;flex-direction:column;gap:26px}
+.archs{display:flex;gap:18px;align-items:end}
+.ar{flex:1;border-radius:200px 200px 0 0;position:relative;overflow:hidden}
+.ar1{height:380px;background:linear-gradient(180deg,#EBD6CC,#D8B3A6)}
+.ar2{height:300px;background:linear-gradient(180deg,#F1E3D9,#E4C7BA)}
+.ar svg{position:absolute;inset:auto 0 0;width:100%}
+.lead{font-size:18px;color:var(--mute);max-width:420px}
+.btn{align-self:flex-start;display:inline-flex;align-items:center;gap:12px;padding:15px 30px;border:1px solid var(--ink);border-radius:40px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:400;transition:.3s}
+.btn:hover{background:var(--ink);color:var(--sand)}
+section{padding:110px 0}
+.eyebrow{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--clay)}
+h2{font-family:Cormorant,serif;font-weight:400;font-size:clamp(38px,5vw,64px);line-height:1}
+h2 i{color:var(--clay)}
+/* índice con números grandes */
+.index{display:grid;grid-template-columns:.8fr 1.2fr;gap:8%}
+.index .intro{position:sticky;top:40px;align-self:start}
+.index .intro p{margin-top:22px;color:var(--mute)}
+.list{list-style:none;counter-reset:n}
+.list li{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:36px 0;border-top:1px solid #D9C6BC;counter-increment:n}
+.list li:last-child{border-bottom:1px solid #D9C6BC}
+.list li:before{content:counter(n,decimal-leading-zero);font-family:Cormorant,serif;font-style:italic;font-size:64px;line-height:1;color:var(--rose)}
+.list h3{font-family:Cormorant,serif;font-weight:500;font-size:32px;line-height:1.1}
+.list p{color:var(--mute);margin-top:8px}
+/* cita */
+.quote{background:var(--blush);text-align:center}
+.quote svg{width:48px;margin-bottom:20px}
+.quote blockquote{font-family:Cormorant,serif;font-style:italic;font-size:clamp(28px,3.6vw,46px);line-height:1.25;max-width:880px;margin:auto}
+.quote cite{display:block;margin-top:22px;font-style:normal;font-size:13px;letter-spacing:.25em;text-transform:uppercase}
+/* visita */
+.visit{display:grid;grid-template-columns:1fr 1fr 1fr;gap:50px;border-top:1px solid #D9C6BC;padding-top:50px;margin-top:40px}
+.visit h4{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--clay);font-weight:500;margin-bottom:12px}
+.visit p{font-family:Cormorant,serif;font-size:26px;line-height:1.25}
+.visit a{border-bottom:1px solid var(--rose)}
+.cta{text-align:center;background:var(--white)}
+.cta p{color:var(--mute);margin:18px auto 34px;max-width:480px}
+footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:34px 5%;font-size:13px;letter-spacing:.1em;color:var(--mute)}
+.fab{position:fixed;right:22px;bottom:22px;z-index:30;width:58px;height:58px;border-radius:50%;background:var(--ink);color:var(--sand);display:grid;place-items:center;font-size:28px;box-shadow:0 10px 26px rgba(58,47,43,.3)}
+@media(max-width:900px){.hero{grid-template-columns:1fr;gap:40px}.index{grid-template-columns:1fr}.index .intro{position:static}.visit{grid-template-columns:1fr;gap:30px}.ar1{height:280px}.ar2{height:220px}}
+@media(max-width:600px){nav ul{display:none}nav .wrap{justify-content:center}.list li{grid-template-columns:64px 1fr}.list li:before{font-size:44px}section{padding:80px 0}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a href="#" class="logo"><svg viewBox="0 0 40 40" fill="none" stroke="#3A2F2B" stroke-width="1.4"><path d="M20 36V12"/><path d="M20 22c-3-6-9-8-13-6 1 5 7 8 13 6Z"/><path d="M20 18c3-6 9-8 13-6-1 5-7 8-13 6Z"/><path d="M20 12c-2-4-1-8 0-9 1 1 2 5 0 9Z"/></svg>LA HIGUERA</a>
+<ul><li><a href="#eventos">Eventos</a></li><li><a href="#salon">El salón</a></li><li><a href="#visita">Visitanos</a></li></ul></div></nav>
+
+<header class="wrap hero">
+ <h1>Fiestas con<br>alma de <i>casa</i><br>y detalle de <i>autor</i>.</h1>
+ <div class="side">
+  <div class="archs" aria-hidden="true">
+   <div class="ar ar1"><svg viewBox="0 0 200 120"><g fill="none" stroke="#9C6B5E" stroke-width="1.2"><path d="M100 120V40"/><path d="M100 80c-10-18-30-24-44-18 4 16 24 26 44 18Z"/><path d="M100 64c10-18 30-24 44-18-4 16-24 26-44 18Z"/><path d="M100 40c-6-12-3-24 0-28 3 4 6 16 0 28Z"/></g></svg></div>
+   <div class="ar ar2"></div>
+  </div>
+  <p class="lead">Cumples infantiles, teens, encuentros familiares y eventos empresariales en un salón cálido de Villa Pueyrredón.</p>
+  <a class="btn" href="https://wa.me/5491135036624?text=Hola%20La%20Higuera!%20Quiero%20consultar%20por%20un%20evento" target="_blank">Consultá tu evento <i class="ph ph-arrow-up-right"></i></a>
+ </div>
+</header>
+
+<section id="eventos" class="wrap">
+ <div class="index">
+  <div class="intro"><span class="eyebrow">Lo que celebramos</span><h2 style="margin-top:14px">Un espacio,<br><i>muchas</i> historias</h2><p>Cada evento se piensa a medida: ambientación, propuesta gastronómica y los detalles que lo hacen tuyo.</p></div>
+  <ol class="list">
+   <li><div><h3>Cumples infantiles</h3><p>Juegos, animación y una mesa dulce que da gusto fotografiar.</p></div></li>
+   <li><div><h3>Teens</h3><p>Una fiesta con onda propia, para que los más grandes la vivan a su manera.</p></div></li>
+   <li><div><h3>Familiares</h3><p>Bautismos, primeros añitos y reuniones para compartir sin preocuparse por nada.</p></div></li>
+   <li><div><h3>Adultos y empresas</h3><p>Cumpleaños, brindis de fin de año y encuentros corporativos.</p></div></li>
+  </ol>
+ </div>
+</section>
+
+<section id="salon" class="quote"><div class="wrap">
+ <svg viewBox="0 0 40 40" fill="none" stroke="#9C6B5E" stroke-width="1.4"><path d="M20 36V12"/><path d="M20 22c-3-6-9-8-13-6 1 5 7 8 13 6Z"/><path d="M20 18c3-6 9-8 13-6-1 5-7 8-13 6Z"/></svg>
+ <blockquote>Creemos que cada celebración merece un lugar luminoso y cálido, donde la familia solo se dedique a disfrutar.</blockquote>
+ <cite>★ 4,4 en Google · más de 400 reseñas</cite>
+</div></section>
+
+<section id="visita" class="wrap">
+ <span class="eyebrow">Te esperamos</span><h2 style="margin-top:14px">Vení a <i>conocernos</i></h2>
+ <div class="visit">
+  <div><h4>Dirección</h4><p><a href="https://maps.google.com/?q=Ladines+3091,+CABA" target="_blank">Ladines 3091<br>Villa Pueyrredón</a></p></div>
+  <div><h4>Atención</h4><p>Lunes a viernes<br>de 17 a 19 h</p></div>
+  <div><h4>Contacto</h4><p><a href="https://wa.me/5491135036624" target="_blank">11 3503-6624</a><br><a href="https://www.instagram.com/salonlahiguera/" target="_blank">@salonlahiguera</a></p></div>
+ </div>
+</section>
+
+<section class="cta"><div class="wrap"><span class="eyebrow">Agenda abierta</span><h2 style="margin-top:14px">Contanos qué querés <i>celebrar</i></h2><p>Te respondemos por WhatsApp con disponibilidad y propuestas.</p>
+<a class="btn" href="https://wa.me/5491135036624?text=Hola!%20Quiero%20consultar%20disponibilidad" target="_blank">Escribinos <i class="ph ph-whatsapp-logo"></i></a></div></section>
+<footer><span>© La Higuera · Salón de fiestas</span><span>Ladines 3091, Villa Pueyrredón, CABA</span></footer>
+<a class="fab" href="https://wa.me/5491135036624?text=Hola%20La%20Higuera!" target="_blank" aria-label="WhatsApp"><i class="ph-fill ph-whatsapp-logo"></i></a>
+</body>
+</html>
